@@ -1,0 +1,19 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm settings
+.idea/
+
+# Personal transaction data
+expenses.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
